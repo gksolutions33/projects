@@ -1,0 +1,10 @@
+matplotlib
+numpy
+pandas
+opencv-python
+keras
+tensorflow
+scikit-learn
+soundfile
+librosa
+pyaudio
